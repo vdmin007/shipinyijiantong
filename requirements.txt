@@ -1,0 +1,28 @@
+# ============================================
+# 视频一键通 — Python 依赖
+# ============================================
+
+# 核心
+openai-whisper>=20240930
+ffmpeg-python>=0.2.0
+pyyaml>=6.0
+python-dotenv>=1.0
+
+# LLM
+openai>=1.0.0
+
+# CLI
+click>=8.0
+rich>=13.0
+
+# Web UI
+gradio>=5.0
+
+# 工具
+pillow>=10.0
+numpy>=1.24
+requests>=2.31
+tqdm>=4.66
+
+# 字幕
+srt>=3.5

@@ -1,0 +1,67 @@
+# ============================================
+# 视频一键通 — 全局配置
+# ============================================
+
+# --- 模型路径 ---
+models:
+  whisper: "medium"                      # tiny/base/small/medium/large
+  whisper_model_dir: "./models/whisper"
+  cosyvoice_dir: "./models/CosyVoice"
+  sadtalker_dir: "./models/SadTalker"
+  sadtalker_checkpoint: "./models/SadTalker/checkpoints"
+
+# --- LLM 配置 ---
+llm:
+  provider: "ollama"                     # ollama | openai | custom
+  model: "qwen2.5:14b"
+  api_base: "http://localhost:11434/v1"
+  api_key: "ollama"
+  temperature: 0.7
+  max_tokens: 2048
+
+# --- 输出 ---
+output:
+  dir: "./output"
+  keep_intermediate: true                # 保留中间产物方便调试
+
+# --- 视频合成 ---
+composer:
+  bgm_volume: 0.15                       # BGM 音量比例
+  subtitle_font: "./assets/fonts/PingFang.ttc"
+  subtitle_font_size: 28
+  subtitle_color: "white"
+  subtitle_outline: 2                    # 字幕描边
+  title_duration: 3                      # 标题显示秒数
+  width: 1080
+  height: 1920                           # 竖屏 9:16
+  fps: 30
+  video_codec: "libx264"
+  audio_codec: "aac"
+  crf: 23                                # 画质（越小越好，18-28）
+
+# --- 发布平台 ---
+platforms:
+  douyin:
+    enabled: true
+    cookie_file: "./cookies/douyin.txt"
+  kuaishou:
+    enabled: true
+    cookie_file: "./cookies/kuaishou.txt"
+  xiaohongshu:
+    enabled: false
+    cookie_file: "./cookies/xhs.txt"
+  bilibili:
+    enabled: false
+    cookie_file: "./cookies/bilibili.txt"
+
+# --- UI 主题 ---
+ui:
+  theme: "dark"                          # dark | light
+  primary_color: "#FF6B00"               # 橙色
+  accent_color: "#FF8C33"
+
+# --- 系统 ---
+system:
+  work_dir: "./workspace"                # 临时工作目录
+  log_level: "INFO"
+  max_workers: 2                         # 并行任务数
