@@ -19,3 +19,5 @@ assets/covers/*
 Thumbs.db
 *.log
 node_modules/
+*.app
+*.dmg

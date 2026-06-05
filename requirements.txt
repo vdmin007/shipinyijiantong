@@ -18,6 +18,13 @@ rich>=13.0
 # Web UI
 gradio>=5.0
 
+# 桌面应用（macOS .app 打包）
+pywebview>=5.0
+pyinstaller>=6.0
+
+# 浏览器自动化（扫码登录用）
+playwright>=1.45
+
 # 工具
 pillow>=10.0
 numpy>=1.24
